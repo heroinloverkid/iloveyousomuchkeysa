@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Selamat Juara 1!</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #ffaee8, #fefeff);
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+      padding: 50px;
+      color: #333;
+    }
+
+    h1 {
+      font-size: 2em;
+      color: #c50042;
+    }
+
+    p {
+      font-size: 1.5em;
+    }
+
+    .music-button {
+      background: white;
+      color: #ff4081;
+      border: 2px solid #ff4081;
+      border-radius: 50px;
+      padding: 12px 30px;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+      margin-top: 30px;
+    }
+
+    .music-button:hover {
+      background: #696969;
+      color: white;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🏆 Congratulation for the Achievement Sayang !! 🎉</h1>
+  <p>I'm so proud of you sayang, you did it to become a number one !
+    Semangat terus yaa sayang sekolahnya, raih cita-cita kamu setinggi langit dan jangan nyerah karena perjalanan kamu masih panjang.<br>
+    
+    Terima kasih ya sayang, hope you like this website that i made<br>
+    
+    Teruslah bersinar dan capai semua impianmu sayang !!</p>
+
+  <button id="musikButton" class="music-button">▶️ Putar Musik</button>
+
+  <audio id="musik" loop>
+    <source src="lagu.mp3" type="audio/mpeg">
+    Browser kamu tidak mendukung audio.
+  </audio>
+
+  <script>
+    const audio = document.getElementById("musik");
+    const btn = document.getElementById("musikButton");
+
+    btn.addEventListener("click", function () {
+      if (audio.paused) {
+        audio.play();
+        btn.textContent = "⏸️ Pause Musik";
+      } else {
+        audio.pause();
+        btn.textContent = "▶️ Putar Musik";
+      }
+    });
+  </script>
+
+</body>
+</html>
